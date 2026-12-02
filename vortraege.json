@@ -1,0 +1,2972 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "باب ذكر فضل الأولياء والصالحين",
+  "video_id": "E-sgF6FJZLs",
+  "dauer_s": 2062,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "ذكر نسبه صلى الله عليه وسلم",
+  "video_id": "KaKWCp6sGIg",
+  "dauer_s": 1588,
+  "datei": "vortraege/002-vortrag.md",
+  "rohdaten": "rohdaten/002-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "في ذكر رضاعه صلى الله عليه وسلم",
+  "video_id": "JvLc95SH0c4",
+  "dauer_s": 825,
+  "datei": "vortraege/003-vortrag.md",
+  "rohdaten": "rohdaten/003-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "قصة حادثة شق الصدر",
+  "video_id": "seSZCx2d3fM",
+  "dauer_s": 927,
+  "datei": "vortraege/004-vortrag.md",
+  "rohdaten": "rohdaten/004-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "ذكر ما كان من أمره بعد وفاة أمه صلى الله عليه وسلم",
+  "video_id": "xg7ryafyHZg",
+  "dauer_s": 807,
+  "datei": "vortraege/005-vortrag.md",
+  "rohdaten": "rohdaten/005-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "ذكر رعيه الغنم صلى الله عليه وسلم",
+  "video_id": "QQbDijsBI7A",
+  "dauer_s": 1340,
+  "datei": "vortraege/006-vortrag.md",
+  "rohdaten": "rohdaten/006-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "قصة بناء الكعبة",
+  "video_id": "VarfaTwbQDU",
+  "dauer_s": 1507,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "إعتراف أهل مكة بنبوته صلى الله عليه وسلم",
+  "video_id": "BFFOWflIr4Y",
+  "dauer_s": 1613,
+  "datei": "vortraege/008-vortrag.md",
+  "rohdaten": "rohdaten/008-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "ذكر طرف من إخباره بالغائبات",
+  "video_id": "RATud7Ul7_E",
+  "dauer_s": 1127,
+  "datei": "vortraege/009-vortrag.md",
+  "rohdaten": "rohdaten/009-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "ذكر معراجه صلى الله عليه وسلم",
+  "video_id": "VUGOJMVUTyg",
+  "dauer_s": 1196,
+  "datei": "vortraege/010-vortrag.md",
+  "rohdaten": "rohdaten/010-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "ذكر عرض رسول الله نفسه على الناس لينصروه",
+  "video_id": "RQzzKUXDQzE",
+  "dauer_s": 1279,
+  "datei": "vortraege/011-vortrag.md",
+  "rohdaten": "rohdaten/011-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "ذكر هجرة الرسول إلى المدينة",
+  "video_id": "Qp7Oh10Qdg4",
+  "dauer_s": 1437,
+  "datei": "vortraege/012-vortrag.md",
+  "rohdaten": "rohdaten/012-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "وصول النبي إلى المدينة",
+  "video_id": "I4PYioJwrsk",
+  "dauer_s": 1329,
+  "datei": "vortraege/013-vortrag.md",
+  "rohdaten": "rohdaten/013-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "حديث أم معبد",
+  "video_id": "cbOxO3FOfSU",
+  "dauer_s": 1638,
+  "datei": "vortraege/014-vortrag.md",
+  "rohdaten": "rohdaten/014-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "ذكر صفة رسول الله",
+  "video_id": "uy8JK3v0WJk",
+  "dauer_s": 1570,
+  "datei": "vortraege/015-vortrag.md",
+  "rohdaten": "rohdaten/015-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "ذكر حسن خلقه صلى الله عليه وسلم",
+  "video_id": "AKnxfzhY2ok",
+  "dauer_s": 1532,
+  "datei": "vortraege/016-vortrag.md",
+  "rohdaten": "rohdaten/016-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "ذكر فضله على الأنبياء وعلو قدره صلى الله عليه وسلم",
+  "video_id": "b8VwZtSHCpc",
+  "dauer_s": 1113,
+  "datei": "vortraege/017-vortrag.md",
+  "rohdaten": "rohdaten/017-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "ذكر عبادة رسول الله صلى الله عليه وسلم",
+  "video_id": "z-OVGxCs-P0",
+  "dauer_s": 1110,
+  "datei": "vortraege/018-vortrag.md",
+  "rohdaten": "rohdaten/018-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "عدد غزواته وسراياه صلى الله عليه وسلم",
+  "video_id": "Mzc6xIFduQk",
+  "dauer_s": 1980,
+  "datei": "vortraege/019-vortrag.md",
+  "rohdaten": "rohdaten/019-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "ذكر وفاته صلى الله عليه وسلم",
+  "video_id": "k7-CewrLUoU",
+  "dauer_s": 1494,
+  "datei": "vortraege/020-vortrag.md",
+  "rohdaten": "rohdaten/020-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "أبو بكر الصديق اسمه ونسبه",
+  "video_id": "-SFVvixz2h0",
+  "dauer_s": 2291,
+  "datei": "vortraege/021-vortrag.md",
+  "rohdaten": "rohdaten/021-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "ذكر خلافة أبي بكر رضي الله عنه",
+  "video_id": "K6N5zNG2ve8",
+  "dauer_s": 2013,
+  "datei": "vortraege/022-vortrag.md",
+  "rohdaten": "rohdaten/022-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "أبو حفص عمر بن الخطاب",
+  "video_id": "pAjFSIXcb9o",
+  "dauer_s": 1894,
+  "datei": "vortraege/023-vortrag.md",
+  "rohdaten": "rohdaten/023-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "ذكر خلافة عمر رضي الله عنه",
+  "video_id": "j5DMgDHALl0",
+  "dauer_s": 2397,
+  "datei": "vortraege/024-vortrag.md",
+  "rohdaten": "rohdaten/024-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "أبو عبد الله عثمان بن عفان",
+  "video_id": "n82iNgIWIaw",
+  "dauer_s": 1915,
+  "datei": "vortraege/025-vortrag.md",
+  "rohdaten": "rohdaten/025-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "أبو الحسن علي بن أبي طالب",
+  "video_id": "ug2IlFDAuJc",
+  "dauer_s": 2014,
+  "datei": "vortraege/026-vortrag.md",
+  "rohdaten": "rohdaten/026-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "كلمات منتخبة من كلام علي بن أبي طالب رضي الله عنه",
+  "video_id": "on9D4JKkT0w",
+  "dauer_s": 2473,
+  "datei": "vortraege/027-vortrag.md",
+  "rohdaten": "rohdaten/027-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "أبو محمد طلحة بن عبيد الله",
+  "video_id": "qq-IAnjpl9U",
+  "dauer_s": 1409,
+  "datei": "vortraege/028-vortrag.md",
+  "rohdaten": "rohdaten/028-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "أبو عبد الله الزبير بن العوام",
+  "video_id": "P0dBrUbVero",
+  "dauer_s": 1126,
+  "datei": "vortraege/029-vortrag.md",
+  "rohdaten": "rohdaten/029-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "أبو محمد عبد الرحمن بن عوف",
+  "video_id": "0BZym27wsU8",
+  "dauer_s": 1789,
+  "datei": "vortraege/030-vortrag.md",
+  "rohdaten": "rohdaten/030-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "سعد بن أبي وقاص",
+  "video_id": "KnCWy_g1TZk",
+  "dauer_s": 1418,
+  "datei": "vortraege/031-vortrag.md",
+  "rohdaten": "rohdaten/031-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "أبو الأعور سعيد بن زيد",
+  "video_id": "W7xFE1MWBNs",
+  "dauer_s": 1105,
+  "datei": "vortraege/032-vortrag.md",
+  "rohdaten": "rohdaten/032-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "أبو عبيدة عامر بن عبد الله بن الجراح",
+  "video_id": "Nwxqp2kOjuQ",
+  "dauer_s": 1469,
+  "datei": "vortraege/033-vortrag.md",
+  "rohdaten": "rohdaten/033-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "حمزة بن عبد المطلب",
+  "video_id": "8vUn-vTTObM",
+  "dauer_s": 1319,
+  "datei": "vortraege/034-vortrag.md",
+  "rohdaten": "rohdaten/034-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "زيد بن حارثة",
+  "video_id": "TI0G1SEbrg4",
+  "dauer_s": 771,
+  "datei": "vortraege/035-vortrag.md",
+  "rohdaten": "rohdaten/035-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "سالم المولى أبي حذيفة",
+  "video_id": "kccQOfb9EVg",
+  "dauer_s": 1449,
+  "datei": "vortraege/036-vortrag.md",
+  "rohdaten": "rohdaten/036-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "مصعب بن عمير",
+  "video_id": "Wn-Db9cBdU0",
+  "dauer_s": 1313,
+  "datei": "vortraege/037-vortrag.md",
+  "rohdaten": "rohdaten/037-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "عمير بن أبي وقاص",
+  "video_id": "798-x8iGmbw",
+  "dauer_s": 1164,
+  "datei": "vortraege/038-vortrag.md",
+  "rohdaten": "rohdaten/038-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "عبد الله بن مسعود",
+  "video_id": "XS6CxAgv8ec",
+  "dauer_s": 1450,
+  "datei": "vortraege/039-vortrag.md",
+  "rohdaten": "rohdaten/039-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "ذكر ورع عبد الله بن مسعود",
+  "video_id": "SwIr9QdGcIA",
+  "dauer_s": 1624,
+  "datei": "vortraege/040-vortrag.md",
+  "rohdaten": "rohdaten/040-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "المقداد بن عمرو",
+  "video_id": "59ma8DBTJ20",
+  "dauer_s": 1384,
+  "datei": "vortraege/041-vortrag.md",
+  "rohdaten": "rohdaten/041-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "صهيب بن سنان",
+  "video_id": "TFOZLmhnqxM",
+  "dauer_s": 2127,
+  "datei": "vortraege/042-vortrag.md",
+  "rohdaten": "rohdaten/042-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "أبو سلمة عبد الله بن عبد الأسد",
+  "video_id": "qqoesb43GzE",
+  "dauer_s": 1168,
+  "datei": "vortraege/043-vortrag.md",
+  "rohdaten": "rohdaten/043-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "زيد بن الخطاب",
+  "video_id": "XKWppHG6snA",
+  "dauer_s": 846,
+  "datei": "vortraege/044-vortrag.md",
+  "rohdaten": "rohdaten/044-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "عبد الله بن سهيل بن عمرو",
+  "video_id": "b1Tqen19Xyo",
+  "dauer_s": 995,
+  "datei": "vortraege/045-vortrag.md",
+  "rohdaten": "rohdaten/045-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "عاصم بن ثابت بن قيس",
+  "video_id": "a5YbNUFdh00",
+  "dauer_s": 641,
+  "datei": "vortraege/046-vortrag.md",
+  "rohdaten": "rohdaten/046-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "عبد الله بن طارق",
+  "video_id": "ZmWs__CSrH8",
+  "dauer_s": 932,
+  "datei": "vortraege/047-vortrag.md",
+  "rohdaten": "rohdaten/047-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "حارثة بن نعمان الأنصاري",
+  "video_id": "3RBLpEG4cHc",
+  "dauer_s": 496,
+  "datei": "vortraege/048-vortrag.md",
+  "rohdaten": "rohdaten/048-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "أبي بن كعب",
+  "video_id": "Y9jA3Lec96w",
+  "dauer_s": 748,
+  "datei": "vortraege/049-vortrag.md",
+  "rohdaten": "rohdaten/049-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "أبو طلحة زيد بن سهل",
+  "video_id": "lTfwIv0ORc8",
+  "dauer_s": 530,
+  "datei": "vortraege/050-vortrag.md",
+  "rohdaten": "rohdaten/050-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "عبد الله بن رواحة",
+  "video_id": "MSLfuDkuVr0",
+  "dauer_s": 1079,
+  "datei": "vortraege/051-vortrag.md",
+  "rohdaten": "rohdaten/051-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "أبو دجانة سماك بن خرشة",
+  "video_id": "ZgugIpMmEks",
+  "dauer_s": 573,
+  "datei": "vortraege/052-vortrag.md",
+  "rohdaten": "rohdaten/052-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "معاذ بن جبل",
+  "video_id": "JuKVopmHZQc",
+  "dauer_s": 1610,
+  "datei": "vortraege/053-vortrag.md",
+  "rohdaten": "rohdaten/053-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "أسيد بن حضير",
+  "video_id": "dQrKlH3G3JU",
+  "dauer_s": 562,
+  "datei": "vortraege/054-vortrag.md",
+  "rohdaten": "rohdaten/054-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "العباس بن عبد المطلب",
+  "video_id": "lPSF2f5xHeY",
+  "dauer_s": 907,
+  "datei": "vortraege/055-vortrag.md",
+  "rohdaten": "rohdaten/055-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "جعفر بن أبي طالب",
+  "video_id": "CllsW1HzQ3M",
+  "dauer_s": 1481,
+  "datei": "vortraege/056-vortrag.md",
+  "rohdaten": "rohdaten/056-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "أبو سفيان الحارث بن عبد المطلب",
+  "video_id": "U8peo9EJnAE",
+  "dauer_s": 669,
+  "datei": "vortraege/057-vortrag.md",
+  "rohdaten": "rohdaten/057-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "سلمان الفارسي",
+  "video_id": "L5ox4vwk_RY",
+  "dauer_s": 1434,
+  "datei": "vortraege/058-vortrag.md",
+  "rohdaten": "rohdaten/058-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "ذكر نبذة عن فضائل سلمان الفارسي",
+  "video_id": "TBAajxbJUgk",
+  "dauer_s": 1211,
+  "datei": "vortraege/059-vortrag.md",
+  "rohdaten": "rohdaten/059-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "ذكر كسب وعمل سلمان الفارسي بيده",
+  "video_id": "cgH9pDUexzw",
+  "dauer_s": 2007,
+  "datei": "vortraege/060-vortrag.md",
+  "rohdaten": "rohdaten/060-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "أبو موسى الأشعري",
+  "video_id": "vzbafbU78zI",
+  "dauer_s": 1445,
+  "datei": "vortraege/061-vortrag.md",
+  "rohdaten": "rohdaten/061-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "ياسر بن مالك أبو عمار",
+  "video_id": "a01te0OuNV8",
+  "dauer_s": 1523,
+  "datei": "vortraege/062-vortrag.md",
+  "rohdaten": "rohdaten/062-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 63,
+  "titel": "عبد الله بن عمر",
+  "video_id": "7mmNrHGgwuE",
+  "dauer_s": 1543,
+  "datei": "vortraege/063-vortrag.md",
+  "rohdaten": "rohdaten/063-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 64,
+  "titel": "عمرو بن أم مكتوم",
+  "video_id": "ciaaYZ_f6k8",
+  "dauer_s": 939,
+  "datei": "vortraege/064-vortrag.md",
+  "rohdaten": "rohdaten/064-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 65,
+  "titel": "أبو ذر جندب بن جنادة",
+  "video_id": "PBFSncKCJWY",
+  "dauer_s": 2099,
+  "datei": "vortraege/065-vortrag.md",
+  "rohdaten": "rohdaten/065-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 66,
+  "titel": "الطفيل بن عمرو الدوسي",
+  "video_id": "glcE57Jrpu8",
+  "dauer_s": 1560,
+  "datei": "vortraege/066-vortrag.md",
+  "rohdaten": "rohdaten/066-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 67,
+  "titel": "حذيفة بن اليمان",
+  "video_id": "GX4Y7HfR104",
+  "dauer_s": 1584,
+  "datei": "vortraege/067-vortrag.md",
+  "rohdaten": "rohdaten/067-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 68,
+  "titel": "خبيب بن عدي",
+  "video_id": "p3-CkUqwZ6A",
+  "dauer_s": 1005,
+  "datei": "vortraege/068-vortrag.md",
+  "rohdaten": "rohdaten/068-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 69,
+  "titel": "أنس بن النضر",
+  "video_id": "sWcSAGs59uM",
+  "dauer_s": 1160,
+  "datei": "vortraege/069-vortrag.md",
+  "rohdaten": "rohdaten/069-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 70,
+  "titel": "أبو الدرداء عويمر بن زيد",
+  "video_id": "_RPoyX1LMyg",
+  "dauer_s": 1227,
+  "datei": "vortraege/070-vortrag.md",
+  "rohdaten": "rohdaten/070-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 71,
+  "titel": "أبو الدرداء عويمر بن زيد 2",
+  "video_id": "BURqywbGTyY",
+  "dauer_s": 1736,
+  "datei": "vortraege/071-2.md",
+  "rohdaten": "rohdaten/071-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 72,
+  "titel": "أبو الدرداء 3",
+  "video_id": "XtZK3RJ633g",
+  "dauer_s": 1040,
+  "datei": "vortraege/072-3.md",
+  "rohdaten": "rohdaten/072-3.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 73,
+  "titel": "عمرو بن الجموح",
+  "video_id": "LHdJtLoagv0",
+  "dauer_s": 995,
+  "datei": "vortraege/073-vortrag.md",
+  "rohdaten": "rohdaten/073-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 74,
+  "titel": "خالد بن الوليد",
+  "video_id": "Zl3dMrrGUEM",
+  "dauer_s": 1484,
+  "datei": "vortraege/074-vortrag.md",
+  "rohdaten": "rohdaten/074-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 75,
+  "titel": "عبد الله بن عمرو بن العاص",
+  "video_id": "C5UypNOFYVY",
+  "dauer_s": 2066,
+  "datei": "vortraege/075-vortrag.md",
+  "rohdaten": "rohdaten/075-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 76,
+  "titel": "سعيد بن عامر الجمحي",
+  "video_id": "5rNT5Xq5_qs",
+  "dauer_s": 1619,
+  "datei": "vortraege/076-vortrag.md",
+  "rohdaten": "rohdaten/076-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 77,
+  "titel": "أبو جندل بن سهيل",
+  "video_id": "PmJUO3gHysU",
+  "dauer_s": 1061,
+  "datei": "vortraege/077-vortrag.md",
+  "rohdaten": "rohdaten/077-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 78,
+  "titel": "ثوبان مولى رسول الله صلى الله عليه وسلم",
+  "video_id": "lOK2qAwW2y4",
+  "dauer_s": 1058,
+  "datei": "vortraege/078-vortrag.md",
+  "rohdaten": "rohdaten/078-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 79,
+  "titel": "واثلة بن الأسقع",
+  "video_id": "w_iZ3cZNo48",
+  "dauer_s": 1215,
+  "datei": "vortraege/079-vortrag.md",
+  "rohdaten": "rohdaten/079-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 80,
+  "titel": "عمران بن حصين",
+  "video_id": "lp1ayZhr_HU",
+  "dauer_s": 1286,
+  "datei": "vortraege/080-vortrag.md",
+  "rohdaten": "rohdaten/080-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 81,
+  "titel": "أبو هريرة رضي الله عنه",
+  "video_id": "1oBFC2ltvFc",
+  "dauer_s": 1401,
+  "datei": "vortraege/081-vortrag.md",
+  "rohdaten": "rohdaten/081-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 82,
+  "titel": "العلاء بن الحضرمي",
+  "video_id": "MkXO-oq2y6I",
+  "dauer_s": 1102,
+  "datei": "vortraege/082-vortrag.md",
+  "rohdaten": "rohdaten/082-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 83,
+  "titel": "خزيمة بن ثابت",
+  "video_id": "0ZXx_ASEgzE",
+  "dauer_s": 733,
+  "datei": "vortraege/083-vortrag.md",
+  "rohdaten": "rohdaten/083-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 84,
+  "titel": "زيد بن ثابت",
+  "video_id": "1OWZrLrxVp4",
+  "dauer_s": 1129,
+  "datei": "vortraege/084-vortrag.md",
+  "rohdaten": "rohdaten/084-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 85,
+  "titel": "عبد الله بن الحارث بن الصمة",
+  "video_id": "Cqo_cKaRaZ4",
+  "dauer_s": 961,
+  "datei": "vortraege/085-vortrag.md",
+  "rohdaten": "rohdaten/085-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 86,
+  "titel": "أنس بن مالك",
+  "video_id": "ZAu4J3VnZ7k",
+  "dauer_s": 952,
+  "datei": "vortraege/086-vortrag.md",
+  "rohdaten": "rohdaten/086-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 87,
+  "titel": "قيس بن سعد بن عبادة",
+  "video_id": "Kklu5hEmDAI",
+  "dauer_s": 1672,
+  "datei": "vortraege/087-vortrag.md",
+  "rohdaten": "rohdaten/087-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 88,
+  "titel": "حكيم بن حزام",
+  "video_id": "i-yg3eOg6EM",
+  "dauer_s": 1454,
+  "datei": "vortraege/088-vortrag.md",
+  "rohdaten": "rohdaten/088-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 89,
+  "titel": "أبو أمامة الباهلي",
+  "video_id": "QDdqQ4GIUgE",
+  "dauer_s": 1476,
+  "datei": "vortraege/089-vortrag.md",
+  "rohdaten": "rohdaten/089-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 90,
+  "titel": "جرير بن عبد الله بن جابر",
+  "video_id": "iDZ1PovmKKI",
+  "dauer_s": 1512,
+  "datei": "vortraege/090-vortrag.md",
+  "rohdaten": "rohdaten/090-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 91,
+  "titel": "عبد الله بن العباس",
+  "video_id": "mewBfXZSnZM",
+  "dauer_s": 1500,
+  "datei": "vortraege/091-vortrag.md",
+  "rohdaten": "rohdaten/091-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 92,
+  "titel": "عبد الله بن العباس 2",
+  "video_id": "S78c6rQVgCc",
+  "dauer_s": 1193,
+  "datei": "vortraege/092-2.md",
+  "rohdaten": "rohdaten/092-2.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 93,
+  "titel": "عبد الله بن العباس 3",
+  "video_id": "VpvN1LSOFsw",
+  "dauer_s": 886,
+  "datei": "vortraege/093-3.md",
+  "rohdaten": "rohdaten/093-3.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 94,
+  "titel": "الحسن بن علي",
+  "video_id": "RuHBzoOFyR0",
+  "dauer_s": 1514,
+  "datei": "vortraege/094-vortrag.md",
+  "rohdaten": "rohdaten/094-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 95,
+  "titel": "الحسين بن علي",
+  "video_id": "b7x8nsmTlVo",
+  "dauer_s": 1603,
+  "datei": "vortraege/095-vortrag.md",
+  "rohdaten": "rohdaten/095-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 96,
+  "titel": "المسور بن مخرمة",
+  "video_id": "pURKFAOqoZo",
+  "dauer_s": 1307,
+  "datei": "vortraege/096-vortrag.md",
+  "rohdaten": "rohdaten/096-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 97,
+  "titel": "ذكر المصطفيات من طبقات الصحابيات",
+  "video_id": "UyjwifqSkmE",
+  "dauer_s": 1218,
+  "datei": "vortraege/097-vortrag.md",
+  "rohdaten": "rohdaten/097-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 98,
+  "titel": "خديجة بنت خويلد",
+  "video_id": "Ja40To5zJmg",
+  "dauer_s": 1239,
+  "datei": "vortraege/098-vortrag.md",
+  "rohdaten": "rohdaten/098-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 99,
+  "titel": "فاطمة بنت رسول الله صلى الله عليه وسلم",
+  "video_id": "rtKJZm__x2U",
+  "dauer_s": 1046,
+  "datei": "vortraege/099-vortrag.md",
+  "rohdaten": "rohdaten/099-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 100,
+  "titel": "عائشة بنت أبي بكر الصديق رضي الله عنهما",
+  "video_id": "J_iaHh5Ld_o",
+  "dauer_s": 1562,
+  "datei": "vortraege/100-vortrag.md",
+  "rohdaten": "rohdaten/100-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 101,
+  "titel": "حديث الإفك",
+  "video_id": "8WL5tx_pXyM",
+  "dauer_s": 2226,
+  "datei": "vortraege/101-vortrag.md",
+  "rohdaten": "rohdaten/101-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 102,
+  "titel": "حفصة بنت عمر بن الخطاب رضي الله عنهما",
+  "video_id": "jtvmvIJB64A",
+  "dauer_s": 1406,
+  "datei": "vortraege/102-vortrag.md",
+  "rohdaten": "rohdaten/102-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 103,
+  "titel": "أم حبيبة واسمها رملة",
+  "video_id": "IPzCqGwd3t8",
+  "dauer_s": 1705,
+  "datei": "vortraege/103-vortrag.md",
+  "rohdaten": "rohdaten/103-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 104,
+  "titel": "جويرية بنت الحارث",
+  "video_id": "dDMUOdkHUE4",
+  "dauer_s": 1802,
+  "datei": "vortraege/104-vortrag.md",
+  "rohdaten": "rohdaten/104-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 105,
+  "titel": "فاطمة بنت أسد",
+  "video_id": "p9LP_-ZD28k",
+  "dauer_s": 1134,
+  "datei": "vortraege/105-vortrag.md",
+  "rohdaten": "rohdaten/105-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 106,
+  "titel": "سمية بنت خياط رضي الله عنها",
+  "video_id": "ZMI_BPWuKa0",
+  "dauer_s": 795,
+  "datei": "vortraege/106-vortrag.md",
+  "rohdaten": "rohdaten/106-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 107,
+  "titel": "أم عمارة رضي الله عنها",
+  "video_id": "kIVE7WulA4E",
+  "dauer_s": 1482,
+  "datei": "vortraege/107-vortrag.md",
+  "rohdaten": "rohdaten/107-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 108,
+  "titel": "أم حرام بنت ملحان رضي الله عنها",
+  "video_id": "BVcZAYQ6NgA",
+  "dauer_s": 1303,
+  "datei": "vortraege/108-vortrag.md",
+  "rohdaten": "rohdaten/108-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 109,
+  "titel": "ذكر المصطفين من التابعين ومن بعدهم على طبقاتهم في بلدانهم",
+  "video_id": "T2kL7f7utIA",
+  "dauer_s": 1957,
+  "datei": "vortraege/109-vortrag.md",
+  "rohdaten": "rohdaten/109-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 110,
+  "titel": "عروة بين الزبير بن العوام",
+  "video_id": "Ws3He8n_Xqc",
+  "dauer_s": 1474,
+  "datei": "vortraege/110-vortrag.md",
+  "rohdaten": "rohdaten/110-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 111,
+  "titel": "القاسم بن محمد بن أبي بكر الصديق",
+  "video_id": "Q4cDpiIroQA",
+  "dauer_s": 856,
+  "datei": "vortraege/111-vortrag.md",
+  "rohdaten": "rohdaten/111-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 112,
+  "titel": "أبو بكر بن عبد الرحمن",
+  "video_id": "Yga04Yejs_Q",
+  "dauer_s": 2099,
+  "datei": "vortraege/112-vortrag.md",
+  "rohdaten": "rohdaten/112-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 113,
+  "titel": "عبيد الله بن عبد الله بن عتبة بن مسعود",
+  "video_id": "BjzMgsr3trI",
+  "dauer_s": 995,
+  "datei": "vortraege/113-vortrag.md",
+  "rohdaten": "rohdaten/113-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 114,
+  "titel": "علي بن عبد الله بن العباس بن عبد المطلب",
+  "video_id": "Ak5-nc8l-KI",
+  "dauer_s": 3201,
+  "datei": "vortraege/114-vortrag.md",
+  "rohdaten": "rohdaten/114-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 115,
+  "titel": "عمر بن عبد العزيز بن مروان",
+  "video_id": "9hWEUkT9KXY",
+  "dauer_s": 2121,
+  "datei": "vortraege/115-vortrag.md",
+  "rohdaten": "rohdaten/115-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 116,
+  "titel": "عمر بن عبد العزيز 2",
+  "video_id": "Sv2CZ2KKQE8",
+  "dauer_s": 1749,
+  "datei": "vortraege/116-2.md",
+  "rohdaten": "rohdaten/116-2.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 117,
+  "titel": "عبد الملك بن عمر بن عبد العزيز",
+  "video_id": "aF52MCPSWq4",
+  "dauer_s": 1816,
+  "datei": "vortraege/117-vortrag.md",
+  "rohdaten": "rohdaten/117-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 118,
+  "titel": "محمد بن مسلم ابن شهاب الزهري",
+  "video_id": "8BY4Fh4Nmuc",
+  "dauer_s": 1346,
+  "datei": "vortraege/118-vortrag.md",
+  "rohdaten": "rohdaten/118-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 119,
+  "titel": "محمد بن المنكدر",
+  "video_id": "w4GVu3xqal4",
+  "dauer_s": 2635,
+  "datei": "vortraege/119-vortrag.md",
+  "rohdaten": "rohdaten/119-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 120,
+  "titel": "عمر بن المنكدر",
+  "video_id": "SUNtlmqG5bo",
+  "dauer_s": 2602,
+  "datei": "vortraege/120-vortrag.md",
+  "rohdaten": "rohdaten/120-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 121,
+  "titel": "أبو حازم سلمة بن دينار الأعرج",
+  "video_id": "0gFxk46vQEo",
+  "dauer_s": 2325,
+  "datei": "vortraege/121-vortrag.md",
+  "rohdaten": "rohdaten/121-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 122,
+  "titel": "جعفر بن محمد بن علي بن الحسين",
+  "video_id": "JugeB4CwnAI",
+  "dauer_s": 2082,
+  "datei": "vortraege/122-vortrag.md",
+  "rohdaten": "rohdaten/122-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 123,
+  "titel": "محمد بن عبد الرحمن بن المغيرة",
+  "video_id": "ZTzc-mn2x7M",
+  "dauer_s": 1163,
+  "datei": "vortraege/123-vortrag.md",
+  "rohdaten": "rohdaten/123-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 124,
+  "titel": "مالك بن أنس",
+  "video_id": "_RxKMQwnvuU",
+  "dauer_s": 1558,
+  "datei": "vortraege/124-vortrag.md",
+  "rohdaten": "rohdaten/124-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 125,
+  "titel": "عبد الله بن عبد العزيز العمري",
+  "video_id": "a7tAUeDFOnc",
+  "dauer_s": 960,
+  "datei": "vortraege/125-vortrag.md",
+  "rohdaten": "rohdaten/125-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 126,
+  "titel": "موسى بن جعفر بن محمد بن علي",
+  "video_id": "ozOjO-XnKfM",
+  "dauer_s": 744,
+  "datei": "vortraege/126-vortrag.md",
+  "rohdaten": "rohdaten/126-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 127,
+  "titel": "عابد من رعاة المدينة",
+  "video_id": "a7UGNHz87Xc",
+  "dauer_s": 1851,
+  "datei": "vortraege/127-vortrag.md",
+  "rohdaten": "rohdaten/127-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 128,
+  "titel": "عابد آخر",
+  "video_id": "it-28g4LRak",
+  "dauer_s": 1907,
+  "datei": "vortraege/128-vortrag.md",
+  "rohdaten": "rohdaten/128-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 129,
+  "titel": "مليكة بنت المنكدر",
+  "video_id": "O_sSR5SsGGk",
+  "dauer_s": 1215,
+  "datei": "vortraege/129-vortrag.md",
+  "rohdaten": "rohdaten/129-vortrag.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 130,
+  "titel": "شرح صفة الصفوة ⧸ {177} أبو الحسن علي بن محمد بن الزاهد",
+  "video_id": "zpVDoVrBgp4",
+  "dauer_s": 1951,
+  "datei": "vortraege/130-177.md",
+  "rohdaten": "rohdaten/130-177.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 131,
+  "titel": "شرح صفة الصفوة ⧸ {178} بنان بن محمد بن حمدان الحمّار",
+  "video_id": "om2g3s3egQo",
+  "dauer_s": 1224,
+  "datei": "vortraege/131-178.md",
+  "rohdaten": "rohdaten/131-178.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 132,
+  "titel": "شرح صفة الصفوة ⧸ {179} أبو علي الروذباري",
+  "video_id": "EMF6DvUzaME",
+  "dauer_s": 555,
+  "datei": "vortraege/132-179.md",
+  "rohdaten": "rohdaten/132-179.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 133,
+  "titel": "شرح صقة الصفوة ⧸ {180} أبو بكر الشبلي",
+  "video_id": "ShzgMQtcEGw",
+  "dauer_s": 1657,
+  "datei": "vortraege/133-180.md",
+  "rohdaten": "rohdaten/133-180.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 134,
+  "titel": "شرح صفة الصفوة ⧸ {181} أبو أحمد المغازلي",
+  "video_id": "1zbpo69nN4g",
+  "dauer_s": 1462,
+  "datei": "vortraege/134-181.md",
+  "rohdaten": "rohdaten/134-181.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 135,
+  "titel": "شرح صفة الصفوة ⧸ {182} جعفر بن محمد بن نصير الخلدي",
+  "video_id": "b2XHD-y4eq8",
+  "dauer_s": 468,
+  "datei": "vortraege/135-182.md",
+  "rohdaten": "rohdaten/135-182.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 136,
+  "titel": "شرح صفة الصفوة ⧸ {183} أبو الحسين محمد بن أحمد بن اسماعيل بن عبيس بن سمعون ويلقب الناطق بالحكمة",
+  "video_id": "Ggm7tsbrDqY",
+  "dauer_s": 2273,
+  "datei": "vortraege/136-183.md",
+  "rohdaten": "rohdaten/136-183.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 137,
+  "titel": "شرح صفة الصفوة ⧸ {184} عبد الصمد بن عمر بن محمد بن إسحاق",
+  "video_id": "ZtESLWicCZA",
+  "dauer_s": 1180,
+  "datei": "vortraege/137-184.md",
+  "rohdaten": "rohdaten/137-184.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 138,
+  "titel": "شرح صفة الصفوة ⧸ {185} عثمان بن عيسى أبو عمر الباقلاوي",
+  "video_id": "UKzekoWFCp8",
+  "dauer_s": 1029,
+  "datei": "vortraege/138-185.md",
+  "rohdaten": "rohdaten/138-185.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 139,
+  "titel": "شرح صفة الصفوة ⧸ {186} أبو أحمد عبد الله بن أحمد بن محمد الفرضي",
+  "video_id": "uVOpu8XHXTY",
+  "dauer_s": 961,
+  "datei": "vortraege/139-186.md",
+  "rohdaten": "rohdaten/139-186.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 140,
+  "titel": "شرح صفة الصفوة ⧸ {187} أبو الطيب طاهر بن عبد الله",
+  "video_id": "j8gkxs-j1og",
+  "dauer_s": 1229,
+  "datei": "vortraege/140-187.md",
+  "rohdaten": "rohdaten/140-187.json",
+  "sammeldatei": "lesen/121-140.md"
+ },
+ {
+  "playlist_nr": 141,
+  "titel": "شرح صفة الصفوة ⧸ {188} ذكر المصطفين من عباد بغداد المجهولي الأسماء",
+  "video_id": "CaM-2zyj7Bo",
+  "dauer_s": 1105,
+  "datei": "vortraege/141-188.md",
+  "rohdaten": "rohdaten/141-188.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 142,
+  "titel": "شرح صفة الصفوة ⧸ {189} ذكر المصطفين من عباد بغداد المجهولي الأسماء (2)",
+  "video_id": "EIcrdQl-nP0",
+  "dauer_s": 1115,
+  "datei": "vortraege/142-189-2.md",
+  "rohdaten": "rohdaten/142-189-2.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 143,
+  "titel": "شرح صفة الصفوة ⧸ {190} ذكر المصطفين من عقلاء المجانين ببغداد",
+  "video_id": "heXGGH_RkmI",
+  "dauer_s": 1175,
+  "datei": "vortraege/143-190.md",
+  "rohdaten": "rohdaten/143-190.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 144,
+  "titel": "شرح صفة الصفوة ⧸ {191} ذكر المصطفين من عقلاء المجانين ببغداد (2)",
+  "video_id": "WzhPMlJ51nA",
+  "dauer_s": 1354,
+  "datei": "vortraege/144-191-2.md",
+  "rohdaten": "rohdaten/144-191-2.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 145,
+  "titel": "شرح صفة الصفوة ⧸ {192} ذكر المصطفيات من عابدات بغداد",
+  "video_id": "HUqpEyRKe_c",
+  "dauer_s": 1072,
+  "datei": "vortraege/145-192.md",
+  "rohdaten": "rohdaten/145-192.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 146,
+  "titel": "شرح صفة الصفوة ⧸ {193} أخوات بشر الحافي",
+  "video_id": "QPR0_tA749U",
+  "dauer_s": 1058,
+  "datei": "vortraege/146-193.md",
+  "rohdaten": "rohdaten/146-193.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 147,
+  "titel": "شرح صفة الصفوة ⧸ {194} ذكر المصطفيات من العابدات البغداديات المجهولات الأسماء",
+  "video_id": "FyfT-ewE3qY",
+  "dauer_s": 1530,
+  "datei": "vortraege/147-194.md",
+  "rohdaten": "rohdaten/147-194.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 148,
+  "titel": "ذكر من اصطفي من أهل المدائن",
+  "video_id": "slCD3gJ3Zv0",
+  "dauer_s": 1396,
+  "datei": "vortraege/148-vortrag.md",
+  "rohdaten": "rohdaten/148-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 149,
+  "titel": "شرح صفة الصفوة ⧸ {196} ذكر المصطفين من أهل واسط",
+  "video_id": "tKNGgcDzNlc",
+  "dauer_s": 1490,
+  "datei": "vortraege/149-196.md",
+  "rohdaten": "rohdaten/149-196.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 150,
+  "titel": "شرح صفة الصفوة ⧸ {197} هشيم بن بشير بن أبي خازم",
+  "video_id": "bTrEmrK5F3E",
+  "dauer_s": 1594,
+  "datei": "vortraege/150-197.md",
+  "rohdaten": "rohdaten/150-197.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 151,
+  "titel": "شرح صفة الصفوة ⧸ {198}  سويد بن غفلة بن عوسجة بن عامر",
+  "video_id": "hYlPm6lUMx8",
+  "dauer_s": 1148,
+  "datei": "vortraege/151-198.md",
+  "rohdaten": "rohdaten/151-198.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 152,
+  "titel": "الأسود بن يزيد بن قيس بن عبدالله",
+  "video_id": "khYw9OhE2cg",
+  "dauer_s": 1819,
+  "datei": "vortraege/152-vortrag.md",
+  "rohdaten": "rohdaten/152-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 153,
+  "titel": "علقمة بن قيس بن عبد الله",
+  "video_id": "CBc3B3yK2y8",
+  "dauer_s": 1238,
+  "datei": "vortraege/153-vortrag.md",
+  "rohdaten": "rohdaten/153-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 154,
+  "titel": "زر بن حبيش الأسدي",
+  "video_id": "LGLH3rAdnlM",
+  "dauer_s": 1894,
+  "datei": "vortraege/154-vortrag.md",
+  "rohdaten": "rohdaten/154-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 155,
+  "titel": "عمرو بن ميمون الأودي",
+  "video_id": "5yVzXHMqlXE",
+  "dauer_s": 1879,
+  "datei": "vortraege/155-vortrag.md",
+  "rohdaten": "rohdaten/155-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 156,
+  "titel": "أويس القرني",
+  "video_id": "H5tqxzjYhcY",
+  "dauer_s": 1949,
+  "datei": "vortraege/156-vortrag.md",
+  "rohdaten": "rohdaten/156-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 157,
+  "titel": "أويس القرني 2",
+  "video_id": "Jus_xb1DwXk",
+  "dauer_s": 942,
+  "datei": "vortraege/157-2.md",
+  "rohdaten": "rohdaten/157-2.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 158,
+  "titel": "عبدة بن هلال الثقفي",
+  "video_id": "naxyEBhlLH8",
+  "dauer_s": 758,
+  "datei": "vortraege/158-vortrag.md",
+  "rohdaten": "rohdaten/158-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 159,
+  "titel": "الربيع بن خثيم الثوري",
+  "video_id": "kjIuDnoZKCY",
+  "dauer_s": 1946,
+  "datei": "vortraege/159-vortrag.md",
+  "rohdaten": "rohdaten/159-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 160,
+  "titel": "عمر بن عتبة بن فرقد السلمي",
+  "video_id": "1Tz0lG4ujqA",
+  "dauer_s": 1278,
+  "datei": "vortraege/160-vortrag.md",
+  "rohdaten": "rohdaten/160-vortrag.json",
+  "sammeldatei": "lesen/141-160.md"
+ },
+ {
+  "playlist_nr": 161,
+  "titel": "عامر بن شراحيل الشعبي",
+  "video_id": "yjJ3AqzFaHs",
+  "dauer_s": 992,
+  "datei": "vortraege/161-vortrag.md",
+  "rohdaten": "rohdaten/161-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 162,
+  "titel": "سعيد بن جبير",
+  "video_id": "opIUhtELTlU",
+  "dauer_s": 1698,
+  "datei": "vortraege/162-vortrag.md",
+  "rohdaten": "rohdaten/162-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 163,
+  "titel": "إبراهيم بن يزيد بن الأسود النخعي",
+  "video_id": "rFLPEWEg9y4",
+  "dauer_s": 1874,
+  "datei": "vortraege/163-vortrag.md",
+  "rohdaten": "rohdaten/163-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 164,
+  "titel": "طلحة بن مصرف بن عمرو بن كعب",
+  "video_id": "xP5VYwTTvMg",
+  "dauer_s": 2387,
+  "datei": "vortraege/164-vortrag.md",
+  "rohdaten": "rohdaten/164-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 165,
+  "titel": "أبو إسحاق عمرو بن عبد الله السبيعي",
+  "video_id": "nsf6x9fqtFs",
+  "dauer_s": 1434,
+  "datei": "vortraege/165-vortrag.md",
+  "rohdaten": "rohdaten/165-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 166,
+  "titel": "منصور بن المعتمر السلمي",
+  "video_id": "f-6AmEhcaSg",
+  "dauer_s": 1578,
+  "datei": "vortraege/166-vortrag.md",
+  "rohdaten": "rohdaten/166-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 167,
+  "titel": "أبو حيان بن سعيد التيمي",
+  "video_id": "BJp1g6V4kZQ",
+  "dauer_s": 1884,
+  "datei": "vortraege/167-vortrag.md",
+  "rohdaten": "rohdaten/167-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 168,
+  "titel": "مثعر بن كدام بن ظهير",
+  "video_id": "wikhaQxjsxE",
+  "dauer_s": 951,
+  "datei": "vortraege/168-vortrag.md",
+  "rohdaten": "rohdaten/168-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 169,
+  "titel": "داوود بن نصير الطائي",
+  "video_id": "sWrYwdc-Gys",
+  "dauer_s": 1935,
+  "datei": "vortraege/169-vortrag.md",
+  "rohdaten": "rohdaten/169-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 170,
+  "titel": "داوود بن نصير الطائي (2)",
+  "video_id": "w5OFO0GXis4",
+  "dauer_s": 2939,
+  "datei": "vortraege/170-2.md",
+  "rohdaten": "rohdaten/170-2.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 171,
+  "titel": "سفيان بن سعيد الثوري",
+  "video_id": "FWCpt8ffexY",
+  "dauer_s": 1903,
+  "datei": "vortraege/171-vortrag.md",
+  "rohdaten": "rohdaten/171-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 172,
+  "titel": "أسيد بن صلهب",
+  "video_id": "KhVAbrYEuS0",
+  "dauer_s": 1503,
+  "datei": "vortraege/172-vortrag.md",
+  "rohdaten": "rohdaten/172-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 173,
+  "titel": "حمزة بن عمارة الزيات",
+  "video_id": "TES4NsDXcIc",
+  "dauer_s": 1747,
+  "datei": "vortraege/173-vortrag.md",
+  "rohdaten": "rohdaten/173-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 174,
+  "titel": "أبو بكر بن عياش",
+  "video_id": "O678R4ohsuI",
+  "dauer_s": 2097,
+  "datei": "vortraege/174-vortrag.md",
+  "rohdaten": "rohdaten/174-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 175,
+  "titel": "وكيع بن الجراح بن مليح",
+  "video_id": "R4z9Mi5TOA0",
+  "dauer_s": 1923,
+  "datei": "vortraege/175-vortrag.md",
+  "rohdaten": "rohdaten/175-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 176,
+  "titel": "أبو داوود الجفري",
+  "video_id": "X_VfWNiWlIk",
+  "dauer_s": 701,
+  "datei": "vortraege/176-vortrag.md",
+  "rohdaten": "rohdaten/176-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 177,
+  "titel": "ذكر المصطفين من عباد الكوفة مجهولي الأسماء",
+  "video_id": "bgsOcjgsisQ",
+  "dauer_s": 1180,
+  "datei": "vortraege/177-vortrag.md",
+  "rohdaten": "rohdaten/177-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 178,
+  "titel": "أم حسان الكوفية",
+  "video_id": "5a9rg9pTLXw",
+  "dauer_s": 2109,
+  "datei": "vortraege/178-vortrag.md",
+  "rohdaten": "rohdaten/178-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 179,
+  "titel": "الأحنف بن قيس",
+  "video_id": "5lervTfh2MQ",
+  "dauer_s": 1144,
+  "datei": "vortraege/179-vortrag.md",
+  "rohdaten": "rohdaten/179-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 180,
+  "titel": "عامر بن عبد الله",
+  "video_id": "gdhY0OlcteY",
+  "dauer_s": 1696,
+  "datei": "vortraege/180-vortrag.md",
+  "rohdaten": "rohdaten/180-vortrag.json",
+  "sammeldatei": "lesen/161-180.md"
+ },
+ {
+  "playlist_nr": 181,
+  "titel": "عامر بن عبد الله 2",
+  "video_id": "lhjQkVgW3Q8",
+  "dauer_s": 1505,
+  "datei": "vortraege/181-2.md",
+  "rohdaten": "rohdaten/181-2.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 182,
+  "titel": "أبو العالية الرياحي",
+  "video_id": "LKKG1ZAFbCg",
+  "dauer_s": 1836,
+  "datei": "vortraege/182-vortrag.md",
+  "rohdaten": "rohdaten/182-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 183,
+  "titel": "صلة بن أشيم العدوي",
+  "video_id": "0G6uiYCXQRs",
+  "dauer_s": 2002,
+  "datei": "vortraege/183-vortrag.md",
+  "rohdaten": "rohdaten/183-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 184,
+  "titel": "أبو رجاء عمران بن ملحان العطاردي",
+  "video_id": "bghY7veOFRA",
+  "dauer_s": 988,
+  "datei": "vortraege/184-vortrag.md",
+  "rohdaten": "rohdaten/184-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 185,
+  "titel": "مطرف بن عبد الله بن الشخير",
+  "video_id": "ijYYNQnnFuo",
+  "dauer_s": 2297,
+  "datei": "vortraege/185-vortrag.md",
+  "rohdaten": "rohdaten/185-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 186,
+  "titel": "صفوان بن محرز المازني",
+  "video_id": "KYBIGDAP9_o",
+  "dauer_s": 1261,
+  "datei": "vortraege/186-vortrag.md",
+  "rohdaten": "rohdaten/186-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 187,
+  "titel": "الحسن البصري",
+  "video_id": "9soisExuUg0",
+  "dauer_s": 1547,
+  "datei": "vortraege/187-vortrag.md",
+  "rohdaten": "rohdaten/187-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 188,
+  "titel": "أبو الشعثاء جابر بن زيد الأزدي",
+  "video_id": "YZudKQi84EQ",
+  "dauer_s": 1272,
+  "datei": "vortraege/188-vortrag.md",
+  "rohdaten": "rohdaten/188-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 189,
+  "titel": "مسلم بن يسار",
+  "video_id": "fBWtGg2citA",
+  "dauer_s": 931,
+  "datei": "vortraege/189-vortrag.md",
+  "rohdaten": "rohdaten/189-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 190,
+  "titel": "محمد بن سيرين",
+  "video_id": "po_m6VEUdqQ",
+  "dauer_s": 1659,
+  "datei": "vortraege/190-vortrag.md",
+  "rohdaten": "rohdaten/190-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 191,
+  "titel": "بكر بن عبد الله المزني",
+  "video_id": "oFetlF1Pd-8",
+  "dauer_s": 1243,
+  "datei": "vortraege/191-vortrag.md",
+  "rohdaten": "rohdaten/191-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 192,
+  "titel": "عبيد بن عمير بن قتادة الليثي",
+  "video_id": "oTAQEZD0T4I",
+  "dauer_s": 1171,
+  "datei": "vortraege/192-vortrag.md",
+  "rohdaten": "rohdaten/192-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 193,
+  "titel": "عطاء بن أبي رباح",
+  "video_id": "9siE6WOhMHM",
+  "dauer_s": 1879,
+  "datei": "vortraege/193-vortrag.md",
+  "rohdaten": "rohdaten/193-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 194,
+  "titel": "عبد الملك بن عبد العزيز بن جريج",
+  "video_id": "WgLj8G51LOA",
+  "dauer_s": 1201,
+  "datei": "vortraege/194-vortrag.md",
+  "rohdaten": "rohdaten/194-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 195,
+  "titel": "وهيب بن الورد بن أبي الورد",
+  "video_id": "6ZrnRWusRn4",
+  "dauer_s": 3069,
+  "datei": "vortraege/195-vortrag.md",
+  "rohdaten": "rohdaten/195-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 196,
+  "titel": "عبد العزيز بن أبي رواد",
+  "video_id": "T8Hc7nPJ0nQ",
+  "dauer_s": 1038,
+  "datei": "vortraege/196-vortrag.md",
+  "rohdaten": "rohdaten/196-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 197,
+  "titel": "سفيان بن عيينة",
+  "video_id": "AoKPiJkP6Pg",
+  "dauer_s": 2235,
+  "datei": "vortraege/197-vortrag.md",
+  "rohdaten": "rohdaten/197-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 198,
+  "titel": "الفضيل بن عياض",
+  "video_id": "3_sH0O274sg",
+  "dauer_s": 2684,
+  "datei": "vortraege/198-vortrag.md",
+  "rohdaten": "rohdaten/198-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 199,
+  "titel": "غزوان بن غزوان الرقاشي",
+  "video_id": "N6-YCHK7Dps",
+  "dauer_s": 1203,
+  "datei": "vortraege/199-vortrag.md",
+  "rohdaten": "rohdaten/199-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 200,
+  "titel": "معاوية بن قرة بن إياس",
+  "video_id": "-gsmQfXJu4o",
+  "dauer_s": 736,
+  "datei": "vortraege/200-vortrag.md",
+  "rohdaten": "rohdaten/200-vortrag.json",
+  "sammeldatei": "lesen/181-200.md"
+ },
+ {
+  "playlist_nr": 201,
+  "titel": "قتادة بن دعامة السدوسي",
+  "video_id": "rLM-dmCtzFA",
+  "dauer_s": 1657,
+  "datei": "vortraege/201-vortrag.md",
+  "rohdaten": "rohdaten/201-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 202,
+  "titel": "إياس بن معاوية بن قرة المزني",
+  "video_id": "akd5bNH0K1g",
+  "dauer_s": 1124,
+  "datei": "vortraege/202-vortrag.md",
+  "rohdaten": "rohdaten/202-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 203,
+  "titel": "محمد بن واسع بن جابر",
+  "video_id": "iWO6NvxtJzo",
+  "dauer_s": 1650,
+  "datei": "vortraege/203-vortrag.md",
+  "rohdaten": "rohdaten/203-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 204,
+  "titel": "مالك بن دينار",
+  "video_id": "YOZc5DWueps",
+  "dauer_s": 1749,
+  "datei": "vortraege/204-vortrag.md",
+  "rohdaten": "rohdaten/204-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 205,
+  "titel": "مالك بن دينار 2",
+  "video_id": "VtIWIUJ5wk4",
+  "dauer_s": 1527,
+  "datei": "vortraege/205-2.md",
+  "rohdaten": "rohdaten/205-2.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 206,
+  "titel": "هارون بن رئاب",
+  "video_id": "3AUAQ22OKxg",
+  "dauer_s": 611,
+  "datei": "vortraege/206-vortrag.md",
+  "rohdaten": "rohdaten/206-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 207,
+  "titel": "أيوب بن أبي تميمة السختياني",
+  "video_id": "334q4GkBMbU",
+  "dauer_s": 1315,
+  "datei": "vortraege/207-vortrag.md",
+  "rohdaten": "rohdaten/207-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 208,
+  "titel": "يحيى بن سليم",
+  "video_id": "kmDFAfXRJxg",
+  "dauer_s": 1065,
+  "datei": "vortraege/208-vortrag.md",
+  "rohdaten": "rohdaten/208-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 209,
+  "titel": "يونس بن عبيد",
+  "video_id": "07lWdqh-XZo",
+  "dauer_s": 1431,
+  "datei": "vortraege/209-vortrag.md",
+  "rohdaten": "rohdaten/209-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 210,
+  "titel": "عبد الله بن عون بن أرطبان",
+  "video_id": "hIXLYaQ_Q_0",
+  "dauer_s": 1261,
+  "datei": "vortraege/210-vortrag.md",
+  "rohdaten": "rohdaten/210-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 211,
+  "titel": "كهمس بن الحسن القيسي",
+  "video_id": "VTbQnp6uIfA",
+  "dauer_s": 1568,
+  "datei": "vortraege/211-vortrag.md",
+  "rohdaten": "rohdaten/211-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 212,
+  "titel": "حسان بن أبي سنان",
+  "video_id": "w6XLtmCurQs",
+  "dauer_s": 1603,
+  "datei": "vortraege/212-vortrag.md",
+  "rohdaten": "rohdaten/212-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 213,
+  "titel": "شميط بن عجلان",
+  "video_id": "Aq2svGXlinM",
+  "dauer_s": 2208,
+  "datei": "vortraege/213-vortrag.md",
+  "rohdaten": "rohdaten/213-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 214,
+  "titel": "هشام بن أبي عبد الله",
+  "video_id": "og2pE5RGdXc",
+  "dauer_s": 1886,
+  "datei": "vortraege/214-vortrag.md",
+  "rohdaten": "rohdaten/214-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 215,
+  "titel": "الحجاج العابد",
+  "video_id": "O4vzCSbkc8c",
+  "dauer_s": 1702,
+  "datei": "vortraege/215-vortrag.md",
+  "rohdaten": "rohdaten/215-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 216,
+  "titel": "حماد بن زيد بن درهم",
+  "video_id": "FEmu-_ME_VM",
+  "dauer_s": 1565,
+  "datei": "vortraege/216-vortrag.md",
+  "rohdaten": "rohdaten/216-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 217,
+  "titel": "عتبة بن أماني بن سمعة",
+  "video_id": "iZgW4xRdikc",
+  "dauer_s": 2338,
+  "datei": "vortraege/217-vortrag.md",
+  "rohdaten": "rohdaten/217-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 218,
+  "titel": "بشر بن منصور السليمي",
+  "video_id": "3Uiz1U625oY",
+  "dauer_s": 1322,
+  "datei": "vortraege/218-vortrag.md",
+  "rohdaten": "rohdaten/218-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 219,
+  "titel": "عبد الرحمن بن مهدي",
+  "video_id": "KQBHFavYr0U",
+  "dauer_s": 2312,
+  "datei": "vortraege/219-vortrag.md",
+  "rohdaten": "rohdaten/219-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 220,
+  "titel": "ذكر المصطفين من عباد البصرة المجاهيل الأسماء",
+  "video_id": "X5AUyl9rN_w",
+  "dauer_s": 2194,
+  "datei": "vortraege/220-vortrag.md",
+  "rohdaten": "rohdaten/220-vortrag.json",
+  "sammeldatei": "lesen/201-220.md"
+ },
+ {
+  "playlist_nr": 221,
+  "titel": "معاذة بنت عبد الله العدوية",
+  "video_id": "efLjuURX98Q",
+  "dauer_s": 1775,
+  "datei": "vortraege/221-vortrag.md",
+  "rohdaten": "rohdaten/221-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 222,
+  "titel": "عجردة العمية",
+  "video_id": "5o85KZ2WCPQ",
+  "dauer_s": 1487,
+  "datei": "vortraege/222-vortrag.md",
+  "rohdaten": "rohdaten/222-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 223,
+  "titel": "عبيدة بنت أبي كلاب",
+  "video_id": "i8lG4HI33L4",
+  "dauer_s": 1377,
+  "datei": "vortraege/223-vortrag.md",
+  "rohdaten": "rohdaten/223-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 224,
+  "titel": "أم حيان السلمية",
+  "video_id": "r4Yq_0Iv_J0",
+  "dauer_s": 1466,
+  "datei": "vortraege/224-vortrag.md",
+  "rohdaten": "rohdaten/224-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 225,
+  "titel": "امرأة أبي عمران الجوني",
+  "video_id": "qeypsnHusCM",
+  "dauer_s": 1604,
+  "datei": "vortraege/225-vortrag.md",
+  "rohdaten": "rohdaten/225-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 226,
+  "titel": "ذكر المصطفيات من عابدات البصرة المجهولات",
+  "video_id": "pPf4FNI0Xo0",
+  "dauer_s": 1485,
+  "datei": "vortraege/226-vortrag.md",
+  "rohdaten": "rohdaten/226-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 227,
+  "titel": "ذكر المصطفين من أهل الأُبلّة",
+  "video_id": "fR_fFV4TfGk",
+  "dauer_s": 1437,
+  "datei": "vortraege/227-vortrag.md",
+  "rohdaten": "rohdaten/227-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 228,
+  "titel": "ذكر المصطفين من عُباد عَبادان",
+  "video_id": "6yz8muheVZQ",
+  "dauer_s": 1390,
+  "datei": "vortraege/228-vortrag.md",
+  "rohdaten": "rohdaten/228-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 229,
+  "titel": "سهل التوستري",
+  "video_id": "DIefbMdpkcc",
+  "dauer_s": 1270,
+  "datei": "vortraege/229-vortrag.md",
+  "rohdaten": "rohdaten/229-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 230,
+  "titel": "أبو إسحاق الشيرازي",
+  "video_id": "4VRPA249iCw",
+  "dauer_s": 1373,
+  "datei": "vortraege/230-vortrag.md",
+  "rohdaten": "rohdaten/230-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 231,
+  "titel": "أبو داود السجستاني",
+  "video_id": "p9DLbOnuM2Q",
+  "dauer_s": 1072,
+  "datei": "vortraege/231-vortrag.md",
+  "rohdaten": "rohdaten/231-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 232,
+  "titel": "ذكر العابدات المصطفيات من أهل البحرين",
+  "video_id": "ClUWT1XsbCQ",
+  "dauer_s": 881,
+  "datei": "vortraege/232-vortrag.md",
+  "rohdaten": "rohdaten/232-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 233,
+  "titel": "ذكر المصطفين من أهل الدينور",
+  "video_id": "tRBItmMbNQw",
+  "dauer_s": 1339,
+  "datei": "vortraege/233-vortrag.md",
+  "rohdaten": "rohdaten/233-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 234,
+  "titel": "ومن المصطفين من أهل أصبهان",
+  "video_id": "d3G6tvfi1S0",
+  "dauer_s": 1724,
+  "datei": "vortraege/234-vortrag.md",
+  "rohdaten": "rohdaten/234-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 235,
+  "titel": "ذكر المصطفين من أهل الري",
+  "video_id": "j3i-ku6oVtM",
+  "dauer_s": 1650,
+  "datei": "vortraege/235-vortrag.md",
+  "rohdaten": "rohdaten/235-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 236,
+  "titel": "يحيى بن معاذ الرازي",
+  "video_id": "pBL5pEGNBZM",
+  "dauer_s": 1859,
+  "datei": "vortraege/236-vortrag.md",
+  "rohdaten": "rohdaten/236-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 237,
+  "titel": "إبراهيم الخواص",
+  "video_id": "o0AVPWISp0s",
+  "dauer_s": 1930,
+  "datei": "vortraege/237-vortrag.md",
+  "rohdaten": "rohdaten/237-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 238,
+  "titel": "أبو يزيدَ البُسطَامي",
+  "video_id": "REIcdos2AKE",
+  "dauer_s": 1782,
+  "datei": "vortraege/238-vortrag.md",
+  "rohdaten": "rohdaten/238-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 239,
+  "titel": "أبو يزيدَ البُسطامي 2",
+  "video_id": "HlzcQObO7iw",
+  "dauer_s": 828,
+  "datei": "vortraege/239-2.md",
+  "rohdaten": "rohdaten/239-2.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 240,
+  "titel": "ذكر المصطفين من أهل نيسابور",
+  "video_id": "V5oVq5Rtn4M",
+  "dauer_s": 1560,
+  "datei": "vortraege/240-vortrag.md",
+  "rohdaten": "rohdaten/240-vortrag.json",
+  "sammeldatei": "lesen/221-240.md"
+ },
+ {
+  "playlist_nr": 241,
+  "titel": "حمدون بن أحمد القصاب",
+  "video_id": "xhx2baVwJcE",
+  "dauer_s": 1717,
+  "datei": "vortraege/241-vortrag.md",
+  "rohdaten": "rohdaten/241-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 242,
+  "titel": "ذكر المصطفين من أهل طوس",
+  "video_id": "2-CcLM_KH4o",
+  "dauer_s": 1259,
+  "datei": "vortraege/242-vortrag.md",
+  "rohdaten": "rohdaten/242-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 243,
+  "titel": "ذكر المصطفين من أهل هرا",
+  "video_id": "D7GdEi1mqXw",
+  "dauer_s": 1147,
+  "datei": "vortraege/243-vortrag.md",
+  "rohdaten": "rohdaten/243-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 244,
+  "titel": "عبد الله بن المبارك",
+  "video_id": "CeHMxBh5t60",
+  "dauer_s": 1643,
+  "datei": "vortraege/244-vortrag.md",
+  "rohdaten": "rohdaten/244-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 245,
+  "titel": "عبد الله بن المبارك 2",
+  "video_id": "R2whzNC61qQ",
+  "dauer_s": 1568,
+  "datei": "vortraege/245-2.md",
+  "rohdaten": "rohdaten/245-2.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 246,
+  "titel": "عبد الله بن المبارك 3",
+  "video_id": "ogncPOc4RQc",
+  "dauer_s": 1604,
+  "datei": "vortraege/246-3.md",
+  "rohdaten": "rohdaten/246-3.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 247,
+  "titel": "محمد بن نصر المروزي",
+  "video_id": "eXqD75n72tE",
+  "dauer_s": 1138,
+  "datei": "vortraege/247-vortrag.md",
+  "rohdaten": "rohdaten/247-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 248,
+  "titel": "إبراهيم بن أدهم",
+  "video_id": "SPbUNzVpThE",
+  "dauer_s": 1493,
+  "datei": "vortraege/248-vortrag.md",
+  "rohdaten": "rohdaten/248-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 249,
+  "titel": "ابراهيم بن أدهم2",
+  "video_id": "ptm88MXxyo4",
+  "dauer_s": 1048,
+  "datei": "vortraege/249-2.md",
+  "rohdaten": "rohdaten/249-2.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 250,
+  "titel": "داوود البلخي",
+  "video_id": "_o3uOc-yVl4",
+  "dauer_s": 1857,
+  "datei": "vortraege/250-vortrag.md",
+  "rohdaten": "rohdaten/250-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 251,
+  "titel": "أحمد بن الخضر",
+  "video_id": "mOixHPztrGA",
+  "dauer_s": 1838,
+  "datei": "vortraege/251-vortrag.md",
+  "rohdaten": "rohdaten/251-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 252,
+  "titel": "محمد بن إسماعيل بن إبراهيم البخاري",
+  "video_id": "ngHxEXXqrcw",
+  "dauer_s": 1565,
+  "datei": "vortraege/252-vortrag.md",
+  "rohdaten": "rohdaten/252-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 253,
+  "titel": "من المصطفين من فرغانة",
+  "video_id": "u1kl62XaZaE",
+  "dauer_s": 1084,
+  "datei": "vortraege/253-vortrag.md",
+  "rohdaten": "rohdaten/253-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 254,
+  "titel": "ذكر المصطفين من عباد خرسان",
+  "video_id": "i6uXqSHC5bs",
+  "dauer_s": 1056,
+  "datei": "vortraege/254-vortrag.md",
+  "rohdaten": "rohdaten/254-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 255,
+  "titel": "ذكر المصطفين من أهل الموصل",
+  "video_id": "z9iYJJ1EGi8",
+  "dauer_s": 1217,
+  "datei": "vortraege/255-vortrag.md",
+  "rohdaten": "rohdaten/255-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 256,
+  "titel": "فتح بن سعيد الموصلي",
+  "video_id": "0rjiDmwfGLk",
+  "dauer_s": 1414,
+  "datei": "vortraege/256-vortrag.md",
+  "rohdaten": "rohdaten/256-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 257,
+  "titel": "ذكر المصطفين من أهل الرقة",
+  "video_id": "8rBplV9LyWE",
+  "dauer_s": 1794,
+  "datei": "vortraege/257-vortrag.md",
+  "rohdaten": "rohdaten/257-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 258,
+  "titel": "ذكر المصطفيات من عابدات الموصل",
+  "video_id": "Jb_151CYmsU",
+  "dauer_s": 1226,
+  "datei": "vortraege/258-vortrag.md",
+  "rohdaten": "rohdaten/258-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 259,
+  "titel": "المصطفيات من عابدات الرقة",
+  "video_id": "Qs4a5YK0hTI",
+  "dauer_s": 984,
+  "datei": "vortraege/259-vortrag.md",
+  "rohdaten": "rohdaten/259-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 260,
+  "titel": "ذكر المصطفين من أهل الشام",
+  "video_id": "lWnx3WbiDQ4",
+  "dauer_s": 1817,
+  "datei": "vortraege/260-vortrag.md",
+  "rohdaten": "rohdaten/260-vortrag.json",
+  "sammeldatei": "lesen/241-260.md"
+ },
+ {
+  "playlist_nr": 261,
+  "titel": "يزيد بن مرثد",
+  "video_id": "T7GWPJtd_CI",
+  "dauer_s": 1194,
+  "datei": "vortraege/261-vortrag.md",
+  "rohdaten": "rohdaten/261-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 262,
+  "titel": "أبو مسلم الخولاني",
+  "video_id": "GIwNrFvT9qQ",
+  "dauer_s": 1871,
+  "datei": "vortraege/262-vortrag.md",
+  "rohdaten": "rohdaten/262-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 263,
+  "titel": "عمير بن هانئ",
+  "video_id": "AFHhTLVV_as",
+  "dauer_s": 1127,
+  "datei": "vortraege/263-vortrag.md",
+  "rohdaten": "rohdaten/263-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 264,
+  "titel": "أبو سليمان الداراني",
+  "video_id": "eB9DKIYJi1s",
+  "dauer_s": 1362,
+  "datei": "vortraege/264-vortrag.md",
+  "rohdaten": "rohdaten/264-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 265,
+  "titel": "أبو سليمان الداراني",
+  "video_id": "L7G-DIoJtbk",
+  "dauer_s": 1343,
+  "datei": "vortraege/265-vortrag.md",
+  "rohdaten": "rohdaten/265-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 266,
+  "titel": "أبو سليمان الداراني",
+  "video_id": "C3oPdPG__WI",
+  "dauer_s": 1631,
+  "datei": "vortraege/266-vortrag.md",
+  "rohdaten": "rohdaten/266-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 267,
+  "titel": "أبو سليمان الداراني",
+  "video_id": "1B9Ng3PQYBc",
+  "dauer_s": 1724,
+  "datei": "vortraege/267-vortrag.md",
+  "rohdaten": "rohdaten/267-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 268,
+  "titel": "سؤال أبو سليمان ما أقرب ما تقرب به إلى الله",
+  "video_id": "PBAIRm_E6YM",
+  "dauer_s": 1517,
+  "datei": "vortraege/268-vortrag.md",
+  "rohdaten": "rohdaten/268-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 269,
+  "titel": "ذكر المصطفين من أهل الشام من الطبقة السادسة",
+  "video_id": "alJWbA07ZyY",
+  "dauer_s": 1984,
+  "datei": "vortraege/269-vortrag.md",
+  "rohdaten": "rohdaten/269-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 270,
+  "titel": "محمد بن أدريس الإمام الشافعي",
+  "video_id": "lWQw95NDmuU",
+  "dauer_s": 1753,
+  "datei": "vortraege/270-vortrag.md",
+  "rohdaten": "rohdaten/270-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 271,
+  "titel": "صفة الصفوة الإمام الشافعي - فضيلة الشيخ حسان الهندي",
+  "video_id": "weqC907gJxU",
+  "dauer_s": 2092,
+  "datei": "vortraege/271-vortrag.md",
+  "rohdaten": "rohdaten/271-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 272,
+  "titel": "صفوة الصفوة - الإمام الشافعي 2 - فضيلة الشيخ حسان الهندي",
+  "video_id": "Ehimqb972Bg",
+  "dauer_s": 1780,
+  "datei": "vortraege/272-2.md",
+  "rohdaten": "rohdaten/272-2.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 273,
+  "titel": "صفة الصفوة الإمام الشافعي 3 - فضيلة الشيخ  حسان الهندي",
+  "video_id": "eTvamjskA9k",
+  "dauer_s": 2024,
+  "datei": "vortraege/273-3.md",
+  "rohdaten": "rohdaten/273-3.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 274,
+  "titel": "أبو غياث المكي - فضيلة الشيخ حسان الهندي",
+  "video_id": "bpVhct9OVek",
+  "dauer_s": 1125,
+  "datei": "vortraege/274-vortrag.md",
+  "rohdaten": "rohdaten/274-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 275,
+  "titel": "ذكر المصطفين من عباد كانوا بمكة لم تعرف أسمائهم",
+  "video_id": "pRd8glIHffU",
+  "dauer_s": 1583,
+  "datei": "vortraege/275-vortrag.md",
+  "rohdaten": "rohdaten/275-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 276,
+  "titel": "حكيمة المكية",
+  "video_id": "_HTfzqVdZ3k",
+  "dauer_s": 1848,
+  "datei": "vortraege/276-vortrag.md",
+  "rohdaten": "rohdaten/276-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 277,
+  "titel": "سعيد بن السائب الطائفي",
+  "video_id": "5sZyn_Xo76A",
+  "dauer_s": 1848,
+  "datei": "vortraege/277-vortrag.md",
+  "rohdaten": "rohdaten/277-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 278,
+  "titel": "طاووس بن كيسان",
+  "video_id": "yntrz5MhMDs",
+  "dauer_s": 1849,
+  "datei": "vortraege/278-vortrag.md",
+  "rohdaten": "rohdaten/278-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 279,
+  "titel": "وهب بن منبه",
+  "video_id": "D2qU0sdEkw4",
+  "dauer_s": 2428,
+  "datei": "vortraege/279-vortrag.md",
+  "rohdaten": "rohdaten/279-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 280,
+  "titel": "المغيرة بن حكيم الصنعاني",
+  "video_id": "HMpvZbe-jRY",
+  "dauer_s": 803,
+  "datei": "vortraege/280-vortrag.md",
+  "rohdaten": "rohdaten/280-vortrag.json",
+  "sammeldatei": "lesen/261-280.md"
+ },
+ {
+  "playlist_nr": 281,
+  "titel": "ذكر المصطفين من عباد اليمن",
+  "video_id": "PAIbrjG0erQ",
+  "dauer_s": 1165,
+  "datei": "vortraege/281-vortrag.md",
+  "rohdaten": "rohdaten/281-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 282,
+  "titel": "ذكر المصطفيات من عابدات اليمن",
+  "video_id": "87C_Z9b-l54",
+  "dauer_s": 964,
+  "datei": "vortraege/282-vortrag.md",
+  "rohdaten": "rohdaten/282-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 283,
+  "titel": "ذكر المصطفين من أهل بغداد",
+  "video_id": "v5nNJUuYImQ",
+  "dauer_s": 1189,
+  "datei": "vortraege/283-vortrag.md",
+  "rohdaten": "rohdaten/283-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 284,
+  "titel": "ولد هارون المعروف بالسبتي",
+  "video_id": "VJ7HbdII-ps",
+  "dauer_s": 1320,
+  "datei": "vortraege/284-vortrag.md",
+  "rohdaten": "rohdaten/284-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 285,
+  "titel": "عبد الله بن مرزوق",
+  "video_id": "HHbAw4i4Y2A",
+  "dauer_s": 1801,
+  "datei": "vortraege/285-vortrag.md",
+  "rohdaten": "rohdaten/285-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 286,
+  "titel": "بشر بن الحارث الحافي",
+  "video_id": "ye5vIlDESTk",
+  "dauer_s": 2789,
+  "datei": "vortraege/286-vortrag.md",
+  "rohdaten": "rohdaten/286-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 287,
+  "titel": "أحمد بن حنبل",
+  "video_id": "2SvcgJGr2Hg",
+  "dauer_s": 1544,
+  "datei": "vortraege/287-vortrag.md",
+  "rohdaten": "rohdaten/287-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 288,
+  "titel": "أحمد بن حنبل 2",
+  "video_id": "DvvPLJcRHdw",
+  "dauer_s": 1983,
+  "datei": "vortraege/288-2.md",
+  "rohdaten": "rohdaten/288-2.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 289,
+  "titel": "السري السقطي",
+  "video_id": "ZssypRkTsUQ",
+  "dauer_s": 1160,
+  "datei": "vortraege/289-vortrag.md",
+  "rohdaten": "rohdaten/289-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 290,
+  "titel": "السري السقطي 2",
+  "video_id": "ifmG-XIq5vw",
+  "dauer_s": 1094,
+  "datei": "vortraege/290-2.md",
+  "rohdaten": "rohdaten/290-2.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 291,
+  "titel": "السري السقطي 3",
+  "video_id": "5btKisupK8s",
+  "dauer_s": 902,
+  "datei": "vortraege/291-3.md",
+  "rohdaten": "rohdaten/291-3.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 292,
+  "titel": "السري السطقي 4",
+  "video_id": "p4youbCLHZg",
+  "dauer_s": 1724,
+  "datei": "vortraege/292-4.md",
+  "rohdaten": "rohdaten/292-4.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 293,
+  "titel": "أبو جعفر المحولي",
+  "video_id": "fji8_HW8whg",
+  "dauer_s": 2312,
+  "datei": "vortraege/293-vortrag.md",
+  "rohdaten": "rohdaten/293-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 294,
+  "titel": "الحسن الفلاس",
+  "video_id": "ps-gwdwcm3U",
+  "dauer_s": 1564,
+  "datei": "vortraege/294-vortrag.md",
+  "rohdaten": "rohdaten/294-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 295,
+  "titel": "فتح بن شحرف بن داوود",
+  "video_id": "6TpUmGLgX58",
+  "dauer_s": 1039,
+  "datei": "vortraege/295-vortrag.md",
+  "rohdaten": "rohdaten/295-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 296,
+  "titel": "أبو إسحاق إبراهيم بن إسحاق الحربي",
+  "video_id": "5SE3Xq3pL1w",
+  "dauer_s": 1333,
+  "datei": "vortraege/296-vortrag.md",
+  "rohdaten": "rohdaten/296-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 297,
+  "titel": "يحيى الجلاء",
+  "video_id": "7P2cf4S0Yc0",
+  "dauer_s": 557,
+  "datei": "vortraege/297-vortrag.md",
+  "rohdaten": "rohdaten/297-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 298,
+  "titel": "زكريا بن يحيى بن عبد الملك",
+  "video_id": "zG3AUZuh-aU",
+  "dauer_s": 788,
+  "datei": "vortraege/298-vortrag.md",
+  "rohdaten": "rohdaten/298-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 299,
+  "titel": "الجنيد بن محمد الجنيد",
+  "video_id": "2SNaYJMv9N0",
+  "dauer_s": 788,
+  "datei": "vortraege/299-vortrag.md",
+  "rohdaten": "rohdaten/299-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 300,
+  "titel": "الإمام الجنيد",
+  "video_id": "XHAAod90xqw",
+  "dauer_s": 788,
+  "datei": "vortraege/300-vortrag.md",
+  "rohdaten": "rohdaten/300-vortrag.json",
+  "sammeldatei": "lesen/281-300.md"
+ },
+ {
+  "playlist_nr": 301,
+  "titel": "الحسن بن علي أبو علي المسوحي",
+  "video_id": "y_nGBPZGlz4",
+  "dauer_s": 2119,
+  "datei": "vortraege/301-vortrag.md",
+  "rohdaten": "rohdaten/301-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 302,
+  "titel": "أبو سعيد الخراز",
+  "video_id": "flpDsSUKOTo",
+  "dauer_s": 2119,
+  "datei": "vortraege/302-vortrag.md",
+  "rohdaten": "rohdaten/302-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 303,
+  "titel": "أبو عبد الله بن الجلاء",
+  "video_id": "0_7Xde2nLS8",
+  "dauer_s": 1050,
+  "datei": "vortraege/303-vortrag.md",
+  "rohdaten": "rohdaten/303-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 304,
+  "titel": "علي بن رزين",
+  "video_id": "edlTvqx2S5A",
+  "dauer_s": 1498,
+  "datei": "vortraege/304-vortrag.md",
+  "rohdaten": "rohdaten/304-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 305,
+  "titel": "أبو مسلم الخولاني(2)",
+  "video_id": "Z3BJHrDAKSs",
+  "dauer_s": 1134,
+  "datei": "vortraege/305-2.md",
+  "rohdaten": "rohdaten/305-2.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 306,
+  "titel": "أحمد بن أبي الحواري",
+  "video_id": "5XEC8O5bKIg",
+  "dauer_s": 1664,
+  "datei": "vortraege/306-vortrag.md",
+  "rohdaten": "rohdaten/306-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 307,
+  "titel": "ذكر المصطفين من أهل الشام من الطبقة السابعة",
+  "video_id": "k2INR_IpBVQ",
+  "dauer_s": 2385,
+  "datei": "vortraege/307-vortrag.md",
+  "rohdaten": "rohdaten/307-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 308,
+  "titel": "ذكر المصطفين من عباد بيت المقدس",
+  "video_id": "vfbx85TW3YA",
+  "dauer_s": 1774,
+  "datei": "vortraege/308-vortrag.md",
+  "rohdaten": "rohdaten/308-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 309,
+  "titel": "ذكر المصطفين من العباد المقدسيين المجهولي الأسماء",
+  "video_id": "ZVczxLAbscA",
+  "dauer_s": 2218,
+  "datei": "vortraege/309-vortrag.md",
+  "rohdaten": "rohdaten/309-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 310,
+  "titel": "ذكر المصطفين من أهل جبلة",
+  "video_id": "ZlsU6yORnRw",
+  "dauer_s": 1533,
+  "datei": "vortraege/310-vortrag.md",
+  "rohdaten": "rohdaten/310-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 311,
+  "titel": "الإمام أبي عمرو الأوزاعي",
+  "video_id": "-P58XFs-K18",
+  "dauer_s": 1780,
+  "datei": "vortraege/311-vortrag.md",
+  "rohdaten": "rohdaten/311-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 312,
+  "titel": "أبو إسحاق الفزاري",
+  "video_id": "_b07GjedZmc",
+  "dauer_s": 2218,
+  "datei": "vortraege/312-vortrag.md",
+  "rohdaten": "rohdaten/312-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 313,
+  "titel": "يوسف بن اسباط",
+  "video_id": "64Q_fnCChXo",
+  "dauer_s": 1584,
+  "datei": "vortraege/313-vortrag.md",
+  "rohdaten": "rohdaten/313-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 314,
+  "titel": "مخلد بن الحسين",
+  "video_id": "PS8cxy5IcaM",
+  "dauer_s": 2001,
+  "datei": "vortraege/314-vortrag.md",
+  "rohdaten": "rohdaten/314-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 315,
+  "titel": "أبو معاوية الأسود",
+  "video_id": "q5q-0r95o7o",
+  "dauer_s": 1337,
+  "datei": "vortraege/315-vortrag.md",
+  "rohdaten": "rohdaten/315-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 316,
+  "titel": "أبو عبيدة الخواص",
+  "video_id": "tCdqviedmDQ",
+  "dauer_s": 1319,
+  "datei": "vortraege/316-vortrag.md",
+  "rohdaten": "rohdaten/316-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 317,
+  "titel": "أحمد بن عاصم الأنطاكي",
+  "video_id": "uhx4PploZ7E",
+  "dauer_s": 1739,
+  "datei": "vortraege/317-vortrag.md",
+  "rohdaten": "rohdaten/317-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 318,
+  "titel": "أبوعبد الله النباجي",
+  "video_id": "bc-g_xwdlso",
+  "dauer_s": 1011,
+  "datei": "vortraege/318-vortrag.md",
+  "rohdaten": "rohdaten/318-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 319,
+  "titel": "أبو الحارث الأولاسي",
+  "video_id": "4ARPTqikYlg",
+  "dauer_s": 947,
+  "datei": "vortraege/319-vortrag.md",
+  "rohdaten": "rohdaten/319-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 320,
+  "titel": "عابد طرسوسي",
+  "video_id": "hksWwnJNLUk",
+  "dauer_s": 963,
+  "datei": "vortraege/320-vortrag.md",
+  "rohdaten": "rohdaten/320-vortrag.json",
+  "sammeldatei": "lesen/301-320.md"
+ },
+ {
+  "playlist_nr": 321,
+  "titel": "الديلمي",
+  "video_id": "TNqAgyWIUhQ",
+  "dauer_s": 1314,
+  "datei": "vortraege/321-vortrag.md",
+  "rohdaten": "rohdaten/321-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 322,
+  "titel": "أم الدرداء",
+  "video_id": "PLHYHMy_0ns",
+  "dauer_s": 822,
+  "datei": "vortraege/322-vortrag.md",
+  "rohdaten": "rohdaten/322-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 323,
+  "titel": "أم البنين بنت عبد العزيز بن مروان",
+  "video_id": "hQDnskFVZfA",
+  "dauer_s": 1617,
+  "datei": "vortraege/323-vortrag.md",
+  "rohdaten": "rohdaten/323-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 324,
+  "titel": "أم هارون",
+  "video_id": "_B79tjWriz0",
+  "dauer_s": 1437,
+  "datei": "vortraege/324-vortrag.md",
+  "rohdaten": "rohdaten/324-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 325,
+  "titel": "آدم بن إياس العسقلاني",
+  "video_id": "VL36j-JkqvU",
+  "dauer_s": 950,
+  "datei": "vortraege/325-vortrag.md",
+  "rohdaten": "rohdaten/325-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 326,
+  "titel": "الليث بن سعد",
+  "video_id": "hsoYMyHIzqM",
+  "dauer_s": 1231,
+  "datei": "vortraege/326-vortrag.md",
+  "rohdaten": "rohdaten/326-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 327,
+  "titel": "عبد الله بن وهب",
+  "video_id": "-r5xUK9z3hQ",
+  "dauer_s": 2100,
+  "datei": "vortraege/327-vortrag.md",
+  "rohdaten": "rohdaten/327-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 328,
+  "titel": "ذكر المصطفين من عباد مصر المجهولي الأسماء",
+  "video_id": "m0QtezBGfMg",
+  "dauer_s": 1586,
+  "datei": "vortraege/328-vortrag.md",
+  "rohdaten": "rohdaten/328-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 329,
+  "titel": "فاطمة بنت عبد الرحمن الحراني",
+  "video_id": "KZg_hub_NDM",
+  "dauer_s": 901,
+  "datei": "vortraege/329-vortrag.md",
+  "rohdaten": "rohdaten/329-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ },
+ {
+  "playlist_nr": 330,
+  "titel": "ذكر المصطفين من عباد الجبال",
+  "video_id": "tZ5cEnaW56M",
+  "dauer_s": 2240,
+  "datei": "vortraege/330-vortrag.md",
+  "rohdaten": "rohdaten/330-vortrag.json",
+  "sammeldatei": "lesen/321-330.md"
+ }
+]

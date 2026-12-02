@@ -1,0 +1,9 @@
+{
+ "src": "C:\\Users\\cihan\\whisper\\sifat-safwa\\transkripte",
+ "out": "C:\\Users\\cihan\\whisper\\sifat-safwa\\repo",
+ "reihe": "شرح صفة الصفوة لابن الجوزي (Ibn al-Jawzi, Sifat al-Safwa)",
+ "sprecher": "فضيلة الشيخ حسان الهندي (Shaykh Hassan al-Hindi)",
+ "sprache": "ar",
+ "gruppe": 20,
+ "titel_weg": "^\\d+\\s*-?\\s*"
+}
